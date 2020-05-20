@@ -1,11 +1,11 @@
 # Brewer's Blocks and Utilities (WIP)
 
 ## Blocks
-Abyssal Stone 
-Sticky Ore
+* Abyssal Stone 
+* Sticky Ore
 
 ## Crops
-Flax
+* Flax
 
 ## Items
-Night Vision Goggles
+* Night Vision Goggles
